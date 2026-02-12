@@ -1,0 +1,154 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f4f4f4;
+}
+
+.navbar {
+    background-color: #131921;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.deliver {
+    color: white;
+    margin-left: 20px;
+}
+
+.deliver .small-text {
+    font-size: 12px;
+    color: #ccc;
+}
+
+.deliver h4 {
+    font-size: 14px;
+}
+
+.search-box {
+    display: flex;
+}
+
+.search-box input {
+    width: 350px;
+    padding: 8px;
+    border: none;
+}
+
+.search-box button {
+    padding: 8px 15px;
+    background-color: orange;
+    border: none;
+    cursor: pointer;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+.menu {
+    background-color: #232f3e;
+    padding: 10px 40px;
+}
+
+.menu a {
+    color: white;
+    margin-right: 20px;
+    text-decoration: none;
+}
+
+.hero {
+    background: linear-gradient(to right, #db0b32, #de1111);
+    text-align: center;
+    padding: 80px 20px;
+    color: white;
+}
+
+.hero button {
+    margin-top: 20px;
+    padding: 10px 20px;
+    background: white;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.products {
+    padding: 50px;
+}
+
+.products h2 {
+    margin-bottom: 25px;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    text-align: center;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.card button {
+    margin-top: 10px;
+    padding: 8px 15px;
+    background-color: #ff9900;
+    border: none;
+    cursor: pointer;
+}
+
+footer {
+    background-color: #131921;
+    color: white;
+    padding: 40px;
+    margin-top: 40px;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.footer-content h4 {
+    margin-bottom: 10px;
+}
+
+footer p {
+    font-size: 14px;
+}
+
+.copyright {
+    text-align: center;
+    margin-top: 20px;
+}
